@@ -56,7 +56,7 @@
     {
       "kind": "skill",
       "name": "forge-release",
-      "summary": "Run the autonomous pre-deploy gate, bump all plugin and site manifests in lockstep, verify builds, and deploy to Helms-AI/marketplace and Cloudflare."
+      "summary": "Review release recommendations, prepare manifests and release notes together, then verify marketplace and site publication."
     },
     {
       "kind": "mcp",
