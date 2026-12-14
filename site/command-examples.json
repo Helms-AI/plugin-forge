@@ -519,5 +519,8 @@
   "node scripts/plugin-forge.mjs rollback --repo \"$repo\" --dry-run": "Preview restoring the last uncommitted migration.",
   "node scripts/plugin-forge.mjs rollback --repo \"$repo\" --apply --plan-digest \"$rollback_digest\"": "Restore the last migration using its reviewed rollback digest.",
   "node \"$FORGE_CLI\" verify-release --repo \"$REPO\" --version \"$VERSION\" --revision \"$MERGED_SHA\"": "Verify each publication target against the merged revision and release version.",
-  "node \"$FORGE_CLI\" release-status --repo \"$REPO\" --version \"$VERSION\" --revision \"$MERGED_SHA\" --targets site,docs": "Recheck only the site and documentation for the specified release revision."
+  "node \"$FORGE_CLI\" release-status --repo \"$REPO\" --version \"$VERSION\" --revision \"$MERGED_SHA\" --targets site,docs": "Recheck only the site and documentation for the specified release revision.",
+  "repair --finding marketplace.legacy-name": "Preview a Plugin Forge repair that replaces the old marketplace name in this plugin. Show me the files and lines before changing anything.",
+  "node scripts/plugin-forge.mjs check --repo \"$repo\"\nnode scripts/plugin-forge.mjs repair --repo \"$repo\" --finding marketplace.legacy-name --dry-run": "Check this plugin for the old marketplace name, then preview the repair without writing any files.",
+  "node scripts/plugin-forge.mjs repair --repo \"$repo\" --finding marketplace.legacy-name --apply --plan-digest \"$digest\"": "Apply the marketplace name repair I just reviewed, using the plan digest from the preview."
 }
